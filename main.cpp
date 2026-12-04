@@ -28,18 +28,34 @@ void count_multiples() {
     (void)count;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
 extern "C" int gentle_prism();
-extern "C" void radiant_kite();
-extern "C" void golden_delta();
-extern "C" void ivory_summit();
+extern "C" void cobalt_orbit();
+extern "C" void vivid_maple();
+extern "C" void swift_thicket();
 
 int main() {
     sum_squares();
     arithmetic_sum();
     absolute_diff();
     count_multiples();
-    radiant_kite();
-    golden_delta();
-    ivory_summit();
+    sum_evens();
+    reverse_text();
+    cobalt_orbit();
+    vivid_maple();
+    swift_thicket();
     return gentle_prism();
 }
